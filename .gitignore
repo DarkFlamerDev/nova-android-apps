@@ -1,4 +1,5 @@
 *.apk
+!releases/*.apk
 *.idsig
 *.keystore
 *.jks
