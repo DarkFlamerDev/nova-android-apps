@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NOVA PLAY</string>
+    <string name="notif_channel_name">Media Playback</string>
+    <string name="notif_channel_desc">Shows active video and audio playback controls</string>
+    <string name="notif_playing">Playing</string>
+    <string name="notif_paused">Paused</string>
+    <string name="notif_action_pause">Pause</string>
+    <string name="notif_action_play">Play</string>
+    <string name="notif_action_stop">Stop</string>
+    <string name="err_perm_denied">Media permission denied — use + Pick Video or grant access in Settings</string>
+    <string name="err_empty_uri">Empty media URI</string>
+    <string name="err_no_sub">Unable to open subtitle file</string>
+    <string name="err_sub_large">Subtitle file too large (&gt;2 MB) — truncated</string>
+    <string name="err_sub_read">Could not read subtitle file</string>
+    <string name="err_decoder_died">Media decoder crashed — please retry</string>
+    <string name="err_media_open">Cannot open media</string>
+    <string name="err_webview_crash">UI renderer restarted — please reopen file</string>
+    <string name="build_libvlc_revision" translatable="false">0c32e70</string>
+    <string name="build_vlc_revision" translatable="false">9a9dea46d6</string>
+</resources>
